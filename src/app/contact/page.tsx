@@ -17,16 +17,16 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    value: "+233 XX XXX XXXX",
+    value: "+233 20 132 2740",
     desc: "Mon - Sat, 8am - 6pm GMT",
-    action: "tel:+233XXXXXXXXX",
+    action: "tel:+233201322740",
   },
   {
     icon: MessageCircle,
     title: "WhatsApp",
-    value: "+233 XX XXX XXXX",
+    value: "+233 20 132 2740",
     desc: "Chat with us anytime",
-    action: "https://wa.me/233XXXXXXXXX",
+    action: "https://wa.me/233201322740",
   },
   {
     icon: Mail,

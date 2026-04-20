@@ -174,7 +174,7 @@ function TrackOrderContent() {
               <p className="text-sm text-muted">
                 Need help? Contact us via{" "}
                 <a
-                  href="https://wa.me/233XXXXXXXXX"
+                  href="https://wa.me/233201322740"
                   className="text-gold hover:underline"
                 >
                   WhatsApp

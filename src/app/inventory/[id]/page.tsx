@@ -177,7 +177,7 @@ export default function CarDetailPage({ params }: { params: Promise<{ id: string
 
             <div className="flex gap-3">
               <a
-                href={`https://wa.me/233XXXXXXXXX?text=Hi! I'm interested in the ${car.name} (${formatPrice(car.price, currency)})`}
+                href={`https://wa.me/233201322740?text=Hi! I'm interested in the ${car.name} (${formatPrice(car.price, currency)})`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 border border-border rounded-xl text-sm text-muted hover:text-[#25D366] hover:border-[#25D366] transition-colors"
